@@ -1,4 +1,6 @@
-# Exploratory Data Analysis: Telecom Churn
+# Telecom Churn: Exploratory Data Analysis
+
+![Telecom Churn: Exploratory Data Analysis](Gemini_Generated_Image_ab85dfcdba7e1e60.jpeg)
 
 A practice script that explores a telecom customer data set with pandas and asks which customers leave their provider (churn). It follows the first article ("Topic 1") of a Kaggle series on exploratory data analysis, as named in the script.
 
@@ -30,3 +32,9 @@ The active part needs the columns `churn`, `international plan` and `customer se
 ## Tech stack
 
 Python, pandas, NumPy, Matplotlib, Seaborn
+
+## Author
+
+**Malik Mohsin Azhar**, M.Sc. Digital Sciences (Software Architecture), TH Köln
+
+[LinkedIn](https://www.linkedin.com/in/malikmohsinazhar/) · [malikmohsinazhar@gmail.com](mailto:malikmohsinazhar@gmail.com)
